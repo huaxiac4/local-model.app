@@ -16,7 +16,11 @@
 
 <br />
 
-<img src="docs/screenshot-dashboard.png" alt="LocalModelManager 主界面预览" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/models-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/models-light.png">
+  <img alt="LocalModelManager 主界面预览" src="docs/models-light.png" width="100%">
+</picture>
 
 </div>
 
@@ -30,22 +34,42 @@
 
 ---
 
-## 界面预览
+## 实机界面预览（浅色 / 深色双主题）
 
-### 1. 模型仓库与工作台
-左侧可折叠导航栏（含左下角统一内存实时折线监控卡）、顶部毛玻璃一体化启动胶囊（随时切模型与启停）、4 层高秩序模型卡片（格式角标、`LIVE` 地址复制徽章、内存/吞吐双列规格框、参数胶囊链）以及底部常驻可展开的 `LogDock`。
+### 顶部菜单栏快捷面板
+常驻 macOS 状态栏，显示运行模型数量、统一内存与可用余量进度条、实时 `tok/s` 与内存占用，随时一键启动/停止模型或打开主工作台。
 
-<img src="docs/screenshot-dashboard.png" alt="模型仓库与工作台" width="100%" />
+<div align="center">
+  <img src="docs/menubar-dark.png" alt="菜单栏快捷面板" width="420" />
+</div>
 
-### 2. 性能分析与实时日志监控
-双 Tab「性能分析 / 运行日志」：汇总卡（Decode / Prefill / KV 命中率 / MTP 接受率）+ Decode/Prefill 双面积对比趋势图 + 4 连实时网格面积监控卡 + 彩色语义高亮等宽终端流。
+### 1. 模型仓库（Models）
+支持网格/列表双视图切换、实时吞吐与内存占用展示、展开查看预填/解码/KV 命中率/MTP 接受率与会话统计、重启/复制连接/清缓存/删除实例等快捷操作。
 
-<img src="docs/screenshot-analytics.png" alt="性能分析与日志监控" width="100%" />
+| 浅色模式 (Light) | 深色模式 (Dark) |
+| :---: | :---: |
+| <img src="docs/models-light.png" alt="模型仓库 浅色模式" width="100%" /> | <img src="docs/models-dark.png" alt="模型仓库 深色模式" width="100%" /> |
 
-### 3. 专业模型设置中心与菜单栏面板
-居中分节参数编辑器支持 **4 组一键场景预设**、**实时统一内存估算条**、`oMLX` / `llama.cpp` 全量调优项（每项均附等宽 CLI / JSON 键名）以及一键复制接入代码；右侧顶部菜单栏面板可随时一键加载/卸载任意模型。
+### 2. 运行预设（Profiles）
+按 `oMLX` / `llama.cpp` 引擎分组展示所有实例的端口、并发、SSD 缓存上限、MTP 推测解码、日志级别与监听地址参数胶囊，一键编辑或启停。
 
-<img src="docs/screenshot-settings-menubar.png" alt="模型设置中心与菜单栏面板" width="100%" />
+| 浅色模式 (Light) | 深色模式 (Dark) |
+| :---: | :---: |
+| <img src="docs/profiles-light.png" alt="运行预设 浅色模式" width="100%" /> | <img src="docs/profiles-dark.png" alt="运行预设 深色模式" width="100%" /> |
+
+### 3. 监控日志与性能分析（Analytics & Logs）
+集成当前性能汇总卡（Decode / Prefill / KV 命中率 / MTP 接受率）、Decode/Prefill 双面积对比趋势图、4 连实时网格面积监控卡以及可点击复制的 `LIVE` API 徽章。
+
+| 浅色模式 (Light) | 深色模式 (Dark) |
+| :---: | :---: |
+| <img src="docs/analytics-light.png" alt="监控日志 浅色模式" width="100%" /> | <img src="docs/analytics-dark.png" alt="监控日志 深色模式" width="100%" /> |
+
+### 4. 系统设置（Settings）
+统一管理模型扫描目录、外观主题（跟随系统 / 浅色 / 深色）、独立配置文件路径、从 DSH 一键导入历史配置以及本机环境检测报告。
+
+| 浅色模式 (Light) | 深色模式 (Dark) |
+| :---: | :---: |
+| <img src="docs/settings-light.png" alt="系统设置 浅色模式" width="100%" /> | <img src="docs/settings-dark.png" alt="系统设置 深色模式" width="100%" /> |
 
 ---
 
